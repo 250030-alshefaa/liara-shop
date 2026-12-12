@@ -1,0 +1,428 @@
+/* LIARA - one shared stylesheet for all four pages */
+
+/* 1. Brand colours */
+:root {
+  --berry: #a21752;
+  --bright: #d70869;
+  --rose: #df7089;
+  --pink: #ffa3b7;
+  --blush: #edc2cd;
+  --soft: #fff6f8;
+  --white: #ffffff;
+  --text: #2b1a21;
+}
+
+/* 2. General */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.5;
+  color: var(--text);
+  background-color: var(--soft);
+}
+
+h1, h2, legend {
+  font-family: Rockwell, Georgia, serif;
+  color: var(--berry);
+  line-height: 1.2;
+}
+
+a {
+  color: var(--berry);
+}
+
+img {
+  max-width: 100%;
+}
+
+/* Keeps hidden items hidden, even inside flex layouts */
+[hidden] {
+  display: none !important;
+}
+
+/* Clear outline for keyboard users */
+a:focus-visible, button:focus-visible, input:focus-visible,
+select:focus-visible, textarea:focus-visible, summary:focus-visible {
+  outline: 3px solid var(--bright);
+  outline-offset: 2px;
+}
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+
+/* 3. Header and navigation (Flexbox) */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background-color: var(--berry);
+  border-bottom: 5px solid var(--pink);
+}
+
+.logo {
+  font-family: Georgia, serif;
+  font-size: 1.5rem;
+  letter-spacing: 0.15em;
+  text-decoration: none;
+  white-space: nowrap;
+  color: var(--white);
+}
+
+.nav-list {
+  display: flex;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Large tap areas for phones: icon above the word */
+.nav-list a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 64px;
+  min-height: 52px;
+  padding: 0.25rem 0.4rem;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  text-decoration: none;
+  color: var(--white);
+}
+
+.nav-list a:hover {
+  background-color: var(--bright);
+}
+
+.nav-list a[aria-current="page"] {
+  color: var(--berry);
+  background-color: var(--white);
+}
+
+.site-header a:focus-visible,
+.site-footer a:focus-visible {
+  outline-color: var(--white);
+}
+
+/* 4. Buttons */
+.button {
+  display: inline-block;
+  min-height: 44px;
+  padding: 0.65rem 1.25rem;
+  border: 2px solid var(--berry);
+  border-radius: 25px;
+  font: inherit;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  color: var(--white);
+  background-color: var(--berry);
+  cursor: pointer;
+}
+
+.button:hover {
+  border-color: var(--bright);
+  background-color: var(--bright);
+}
+
+.button-light {
+  color: var(--berry);
+  background-color: var(--white);
+}
+
+.button-light:hover {
+  color: var(--white);
+}
+
+/* 5. Home page */
+.hero {
+  padding: 2rem 1rem;
+  text-align: center;
+  background-color: var(--blush);
+  border-radius: 20px;
+}
+
+.hero img {
+  width: 100%;
+  max-width: 320px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 20px;
+  background-color: var(--white);
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.category-card {
+  padding: 1.75rem 1rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  background-color: var(--white);
+  border: 2px solid var(--rose);
+  border-radius: 16px;
+}
+
+.category-card:hover {
+  background-color: var(--blush);
+}
+
+/* 6. Products page (CSS Grid) */
+.filter {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.filter select {
+  max-width: 220px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0.75rem;
+  background-color: var(--white);
+  border: 1px solid var(--blush);
+  border-radius: 16px;
+}
+
+.product-card img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  overflow: hidden;
+  border-radius: 12px;
+  background-color: var(--blush);
+}
+
+.product-card h2 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.price {
+  margin: 0;
+  font-weight: bold;
+}
+
+.product-card details p {
+  margin: 0.5rem 0 0;
+}
+
+.product-card .button {
+  margin-top: auto;
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}
+
+/* 7. Panels and forms */
+.panel {
+  max-width: 700px;
+  margin: 0 auto 1.5rem;
+  padding: 1.25rem;
+  background-color: var(--white);
+  border: 1px solid var(--blush);
+  border-radius: 16px;
+}
+
+label {
+  display: block;
+  margin-top: 0.75rem;
+  font-weight: bold;
+}
+
+.filter label,
+.product-card label {
+  margin: 0;
+}
+
+input, select, textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.5rem;
+  font: inherit;
+  color: var(--text);
+  background-color: var(--white);
+  border: 2px solid var(--rose);
+  border-radius: 8px;
+}
+
+fieldset {
+  min-width: 0;
+  margin: 0 0 1rem;
+  padding: 0 1rem 1rem;
+  border: 1px solid var(--rose);
+  border-radius: 12px;
+}
+
+legend {
+  padding: 0 0.5rem;
+  font-size: 1.2rem;
+}
+
+form .button {
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.avatar {
+  margin: 0;
+  font-size: 3rem;
+  text-align: center;
+}
+
+.notice {
+  padding: 0.75rem 1rem;
+  background-color: var(--soft);
+  border-left: 5px solid var(--berry);
+}
+
+/* 8. Error and success messages (used by JavaScript) */
+.error {
+  display: block;
+  font-weight: bold;
+  color: #b00020;
+}
+
+.invalid {
+  border-color: #b00020;
+  background-color: #fff0f0;
+}
+
+.message {
+  padding: 0.75rem 1rem;
+  font-weight: bold;
+  color: #14532d;
+  background-color: #e8f7ec;
+  border: 2px solid #14532d;
+  border-radius: 10px;
+}
+
+.message:empty {
+  display: none;
+}
+
+/* Product message stays visible at the bottom of the screen */
+#shop-message {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  left: 1rem;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* 9. Cart list */
+.cart-list {
+  padding: 0;
+  list-style: none;
+}
+
+.cart-list li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--blush);
+}
+
+.cart-list button {
+  min-width: 44px;
+  min-height: 44px;
+  font: inherit;
+  color: var(--berry);
+  background-color: var(--white);
+  border: 2px solid var(--berry);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.total {
+  font-size: 1.3rem;
+  font-weight: bold;
+  text-align: right;
+}
+
+/* 10. Footer */
+.site-footer {
+  padding: 1rem;
+  text-align: center;
+  color: var(--white);
+  background-color: var(--berry);
+}
+
+.site-footer a {
+  color: var(--white);
+}
+
+/* 11. Tablet: 768px and wider */
+@media (min-width: 768px) {
+  .site-header {
+    padding: 0.75rem 2rem;
+  }
+
+  .logo {
+    font-size: 2rem;
+  }
+
+  .nav-list {
+    gap: 0.75rem;
+  }
+
+  .nav-list a {
+    flex-direction: row;
+    gap: 0.4rem;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .product-card {
+    padding: 1rem;
+  }
+
+  form .button {
+    width: auto;
+    margin-right: 0.5rem;
+  }
+}
+
+/* 12. Desktop: 1024px and wider */
+@media (min-width: 1024px) {
+  .product-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .hero {
+    padding: 2rem;
+  }
+}

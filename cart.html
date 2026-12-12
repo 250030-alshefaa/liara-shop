@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Page settings -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Review your LIARA cart, total and order history.">
+  <title>LIARA | Cart</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <!-- Header: logo and main navigation -->
+  <header class="site-header">
+    <a class="logo" href="index.html"><span aria-hidden="true">✿</span> LIARA</a>
+    <nav aria-label="Main navigation">
+      <ul class="nav-list">
+        <li><a href="products.html"><span aria-hidden="true">🧶</span> Products</a></li>
+        <li><a href="cart.html" aria-current="page"><span aria-hidden="true">🛒</span> Cart</a></li>
+        <li><a href="account.html"><span aria-hidden="true">👤</span> Account</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Cart</h1>
+
+    <!-- Items are added here by JavaScript -->
+    <section class="panel">
+      <h2>Your products</h2>
+      <p id="cart-empty">Your cart is empty. <a href="products.html">Browse products</a>.</p>
+      <ul id="cart-items" class="cart-list"></ul>
+      <p class="total">Grand total: <span id="cart-total">0.000</span> OMR</p>
+    </section>
+
+    <!-- Demo payment: nothing is sent or saved -->
+    <section class="panel">
+      <h2>Payment details (demo)</h2>
+      <p class="notice">This is a student demo. Do not enter real card details. Use the test number 1111222233334444. Nothing is sent or saved.</p>
+
+      <form id="payment-form" autocomplete="off">
+        <label for="card-name">Name on card</label>
+        <input type="text" id="card-name" required minlength="3">
+        <span class="error" id="card-name-error"></span>
+
+        <label for="card-number">Card number (16 digits)</label>
+        <input type="text" id="card-number" required inputmode="numeric" pattern="[0-9]{16}" maxlength="16">
+        <span class="error" id="card-number-error"></span>
+
+        <label for="card-expiry">Expiry date (MM/YY)</label>
+        <input type="text" id="card-expiry" required pattern="(0[1-9]|1[0-2])/[0-9]{2}" maxlength="5" placeholder="MM/YY">
+        <span class="error" id="card-expiry-error"></span>
+
+        <label for="card-cvv">Security code (3 digits)</label>
+        <input type="text" id="card-cvv" required inputmode="numeric" pattern="[0-9]{3}" maxlength="3">
+        <span class="error" id="card-cvv-error"></span>
+
+        <button type="submit" class="button">Pay (demo)</button>
+      </form>
+      <p id="payment-message" class="message" role="status"></p>
+    </section>
+
+    <!-- Past demo orders are listed here by JavaScript -->
+    <section class="panel">
+      <h2>Order history</h2>
+      <p id="history-empty">No orders yet.</p>
+      <ul id="order-history"></ul>
+    </section>
+  </main>
+
+  <!-- Footer with an external link -->
+  <footer class="site-footer">
+    <p>© 2026 LIARA. Student project.</p>
+    <p><a href="https://en.wikipedia.org/wiki/Crochet" target="_blank" rel="noopener">Learn about crochet (Wikipedia)</a></p>
+  </footer>
+
+</body>
+</html>

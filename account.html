@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Page settings -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Create your LIARA demo profile and add your location.">
+  <title>LIARA | Account</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <!-- Header: logo and main navigation -->
+  <header class="site-header">
+    <a class="logo" href="index.html"><span aria-hidden="true">✿</span> LIARA</a>
+    <nav aria-label="Main navigation">
+      <ul class="nav-list">
+        <li><a href="products.html"><span aria-hidden="true">🧶</span> Products</a></li>
+        <li><a href="cart.html"><span aria-hidden="true">🛒</span> Cart</a></li>
+        <li><a href="account.html" aria-current="page"><span aria-hidden="true">👤</span> Account</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Your account</h1>
+
+    <div class="panel">
+      <p class="avatar" aria-hidden="true">👤</p>
+
+      <!-- Privacy information for the form -->
+      <p class="notice" id="privacy-note">Privacy: this is a student demo. Your name, email, phone and location are saved only in this browser. Your password is never saved or sent. You can delete your saved details at any time. Please use made-up information.</p>
+
+      <form id="account-form" aria-describedby="privacy-note">
+        <fieldset>
+          <legend>Profile</legend>
+          <label for="full-name">Full name</label>
+          <input type="text" id="full-name" required minlength="3" autocomplete="name">
+          <span class="error" id="full-name-error"></span>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" required autocomplete="email">
+          <span class="error" id="email-error"></span>
+
+          <label for="phone">Phone (8 digits)</label>
+          <input type="tel" id="phone" required pattern="[0-9]{8}" maxlength="8" autocomplete="off">
+          <span class="error" id="phone-error"></span>
+        </fieldset>
+
+        <fieldset>
+          <legend>Password</legend>
+          <label for="password">Password (at least 8 characters)</label>
+          <input type="password" id="password" required minlength="8" autocomplete="new-password">
+          <span class="error" id="password-error"></span>
+
+          <label for="confirm-password">Confirm password</label>
+          <input type="password" id="confirm-password" required minlength="8" autocomplete="new-password">
+          <span class="error" id="confirm-password-error"></span>
+        </fieldset>
+
+        <fieldset>
+          <legend><span aria-hidden="true">📍</span> Location</legend>
+          <label for="region">Governorate</label>
+          <select id="region" required>
+            <option value="">Choose one</option>
+            <option>Muscat</option>
+            <option>Dhofar</option>
+            <option>Musandam</option>
+            <option>Al Buraimi</option>
+            <option>Al Dakhiliyah</option>
+            <option>Al Batinah North</option>
+            <option>Al Batinah South</option>
+            <option>Al Sharqiyah North</option>
+            <option>Al Sharqiyah South</option>
+            <option>Al Dhahirah</option>
+            <option>Al Wusta</option>
+          </select>
+          <span class="error" id="region-error"></span>
+
+          <label for="address">Address</label>
+          <textarea id="address" required minlength="5" rows="3"></textarea>
+          <span class="error" id="address-error"></span>
+        </fieldset>
+
+        <button type="submit" class="button">Save profile</button>
+        <button type="button" class="button button-light" id="clear-profile">Delete saved details</button>
+      </form>
+      <p id="account-message" class="message" role="status"></p>
+    </div>
+  </main>
+
+  <!-- Footer with an external link -->
+  <footer class="site-footer">
+    <p>© 2026 LIARA. Student project.</p>
+    <p><a href="https://en.wikipedia.org/wiki/Crochet" target="_blank" rel="noopener">Learn about crochet (Wikipedia)</a></p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Page settings -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse LIARA crochet keychains, dolls and scarves.">
+  <title>LIARA | Products</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <!-- Header: logo and main navigation -->
+  <header class="site-header">
+    <a class="logo" href="index.html"><span aria-hidden="true">✿</span> LIARA</a>
+    <nav aria-label="Main navigation">
+      <ul class="nav-list">
+        <li><a href="products.html" aria-current="page"><span aria-hidden="true">🧶</span> Products</a></li>
+        <li><a href="cart.html"><span aria-hidden="true">🛒</span> Cart</a></li>
+        <li><a href="account.html"><span aria-hidden="true">👤</span> Account</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Products</h1>
+
+    <!-- Filter by product type -->
+    <div class="filter">
+      <label for="type-filter">Type</label>
+      <select id="type-filter">
+        <option value="all">All</option>
+        <option value="keychains">Keychains</option>
+        <option value="dolls">Dolls</option>
+        <option value="scarves">Scarves</option>
+      </select>
+    </div>
+
+    <!-- JavaScript shows messages here -->
+    <p id="shop-message" class="message" role="status"></p>
+
+    <div class="product-grid">
+
+      <!-- Product 1: Bear Keychain -->
+      <article class="product-card" id="bear-keychain" data-type="keychains" data-name="Bear Keychain" data-price="2.500">
+        <img src="images/bear-keychain.jpeg" alt="White crochet bear keychain with a pink bow">
+        <h2>Bear Keychain</h2>
+        <p class="price">2.500 OMR</p>
+        <details>
+          <summary>Product details</summary>
+          <p>A small white bear to hang on your bag or keys.</p>
+        </details>
+        <label for="colour-bear-keychain">Colour</label>
+        <select id="colour-bear-keychain">
+          <option>White</option>
+          <option>Pink</option>
+          <option>Brown</option>
+        </select>
+        <button type="button" class="button" id="add-bear-keychain">Add to cart</button>
+      </article>
+
+      <!-- Product 2: Cherry Keychain -->
+      <article class="product-card" id="cherry-keychain" data-type="keychains" data-name="Cherry Keychain" data-price="2.000">
+        <img src="images/cherry-keychain.jpeg" alt="Two red crochet cherries on a keyring">
+        <h2>Cherry Keychain</h2>
+        <p class="price">2.000 OMR</p>
+        <details>
+          <summary>Product details</summary>
+          <p>A pair of cherries with a leafy green bow.</p>
+        </details>
+        <label for="colour-cherry-keychain">Colour</label>
+        <select id="colour-cherry-keychain">
+          <option>Red</option>
+          <option>Pink</option>
+          <option>Purple</option>
+        </select>
+        <button type="button" class="button" id="add-cherry-keychain">Add to cart</button>
+      </article>
+
+      <!-- Product 3: Chick Keychain -->
+      <article class="product-card" id="chick-keychain" data-type="keychains" data-name="Chick Keychain" data-price="2.000">
+        <img src="images/chick-keychain.jpeg" alt="Small yellow crochet chick keychain">
+        <h2>Chick Keychain</h2>
+        <p class="price">2.000 OMR</p>
+        <details>
+          <summary>Product details</summary>
+          <p>A tiny round chick that fits in your hand.</p>
+        </details>
+        <label for="colour-chick-keychain">Colour</label>
+        <select id="colour-chick-keychain">
+          <option>Yellow</option>
+          <option>White</option>
+          <option>Pink</option>
+        </select>
+        <button type="button" class="button" id="add-chick-keychain">Add to cart</button>
+      </article>
+
+      <!-- Product 4: Jellyfish Keychain -->
+      <article class="product-card" id="jellyfish-keychain" data-type="keychains" data-name="Jellyfish Keychain" data-price="3.000">
+        <img src="images/jellyfish-keychain.jpeg" alt="Pink and white crochet jellyfish keychain">
+        <h2>Jellyfish Keychain</h2>
+        <p class="price">3.000 OMR</p>
+        <details>
+          <summary>Product details</summary>
+          <p>A playful jellyfish with curly tentacles.</p>
+        </details>
+        <label for="colour-jellyfish-keychain">Colour</label>
+        <select id="colour-jellyfish-keychain">
+          <option>Pink</option>
+          <option>Blue</option>
+          <option>Purple</option>
+        </select>
+        <button type="button" class="button" id="add-jellyfish-keychain">Add to cart</button>
+      </article>
+
+      <!-- Product 5: Frog Doll -->
+      <article class="product-card" id="frog-doll" data-type="dolls" data-name="Frog Doll" data-price="6.000">
+        <img src="images/frog-doll.jpeg" alt="Green crochet frog doll with a red bow">
+        <h2>Frog Doll</h2>
+        <p class="price">6.000 OMR</p>
+        <details>
+          <summary>Product details</summary>
+          <p>A soft handmade frog with long legs and a bow.</p>
+        </details>
+        <label for="colour-frog-doll">Colour</label>
+        <select id="colour-frog-doll">
+          <option>Green</option>
+          <option>Pink</option>
+          <option>Blue</option>
+        </select>
+        <button type="button" class="button" id="add-frog-doll">Add to cart</button>
+      </article>
+
+      <!-- Product 6: Duck Doll -->
+      <article class="product-card" id="duck-doll" data-type="dolls" data-name="Duck Doll" data-price="5.000">
+        <img src="images/duck-doll.jpeg" alt="Yellow crochet duck doll wearing a brown hat">
+        <h2>Duck Doll</h2>
+        <p class="price">5.000 OMR</p>
+        <details>
+          <summary>Product details</summary>
+          <p>A little duck with a sun hat and a neck tie.</p>
+        </details>
+        <label for="colour-duck-doll">Colour</label>
+        <select id="colour-duck-doll">
+          <option>Yellow</option>
+          <option>White</option>
+          <option>Pink</option>
+        </select>
+        <button type="button" class="button" id="add-duck-doll">Add to cart</button>
+      </article>
+
+      <!-- Product 7: Strawberry Bunny -->
+      <article class="product-card" id="bunny-doll" data-type="dolls" data-name="Strawberry Bunny" data-price="7.000">
+        <img src="images/bunny-doll.jpeg" alt="White crochet bunny doll in a pink strawberry outfit">
+        <h2>Strawberry Bunny</h2>
+        <p class="price">7.000 OMR</p>
+        <details>
+          <summary>Product details</summary>
+          <p>A long-eared bunny dressed in a strawberry outfit.</p>
+        </details>
+        <label for="colour-bunny-doll">Colour</label>
+        <select id="colour-bunny-doll">
+          <option>Pink</option>
+          <option>Blue</option>
+          <option>Purple</option>
+        </select>
+        <button type="button" class="button" id="add-bunny-doll">Add to cart</button>
+      </article>
+
+      <!-- Product 8: Orange Plush -->
+      <article class="product-card" id="orange-doll" data-type="dolls" data-name="Orange Plush" data-price="4.000">
+        <img src="images/orange-doll.jpeg" alt="Round crochet orange with green leaves">
+        <h2>Orange Plush</h2>
+        <p class="price">4.000 OMR</p>
+        <details>
+          <summary>Product details</summary>
+          <p>A cheerful soft fruit, ideal as a small gift.</p>
+        </details>
+        <label for="colour-orange-doll">Colour</label>
+        <select id="colour-orange-doll">
+          <option>Orange</option>
+          <option>Yellow</option>
+          <option>Red</option>
+        </select>
+        <button type="button" class="button" id="add-orange-doll">Add to cart</button>
+      </article>
+
+      <!-- Product 9: Bow Scarf -->
+      <article class="product-card" id="red-scarf" data-type="scarves" data-name="Bow Scarf" data-price="8.000">
+        <img src="images/red-scarf.jpeg" alt="Dark red crochet scarf with white bows">
+        <h2>Bow Scarf</h2>
+        <p class="price">8.000 OMR</p>
+        <details>
+          <summary>Product details</summary>
+          <p>A ribbed scarf with fringes and two small bows.</p>
+        </details>
+        <label for="colour-red-scarf">Colour</label>
+        <select id="colour-red-scarf">
+          <option>Dark red</option>
+          <option>Pink</option>
+          <option>Cream</option>
+        </select>
+        <button type="button" class="button" id="add-red-scarf">Add to cart</button>
+      </article>
+
+      <!-- Product 10: Piano Scarf -->
+      <article class="product-card" id="piano-scarf" data-type="scarves" data-name="Piano Scarf" data-price="9.000">
+        <img src="images/piano-scarf.jpeg" alt="Cream crochet scarf with a black piano key pattern">
+        <h2>Piano Scarf</h2>
+        <p class="price">9.000 OMR</p>
+        <details>
+          <summary>Product details</summary>
+          <p>A scarf for music lovers, with a piano key design.</p>
+        </details>
+        <label for="colour-piano-scarf">Colour</label>
+        <select id="colour-piano-scarf">
+          <option>Cream and black</option>
+          <option>Pink and black</option>
+        </select>
+        <button type="button" class="button" id="add-piano-scarf">Add to cart</button>
+      </article>
+
+      <!-- Product 11: Two-Tone Scarf -->
+      <article class="product-card" id="brown-scarf" data-type="scarves" data-name="Two-Tone Scarf" data-price="8.000">
+        <img src="images/brown-scarf.jpeg" alt="Cream and brown crochet scarf with fringes">
+        <h2>Two-Tone Scarf</h2>
+        <p class="price">8.000 OMR</p>
+        <details>
+          <summary>Product details</summary>
+          <p>A soft textured scarf in two colours.</p>
+        </details>
+        <label for="colour-brown-scarf">Colour</label>
+        <select id="colour-brown-scarf">
+          <option>Cream and brown</option>
+          <option>Cream and pink</option>
+        </select>
+        <button type="button" class="button" id="add-brown-scarf">Add to cart</button>
+      </article>
+
+      <!-- Product 12: Star Scarf Set -->
+      <article class="product-card" id="star-set" data-type="scarves" data-name="Star Scarf Set" data-price="12.000">
+        <img src="images/star-set.jpeg" alt="Green crochet scarf and hat with cream star warmers">
+        <h2>Star Scarf Set</h2>
+        <p class="price">12.000 OMR</p>
+        <details>
+          <summary>Product details</summary>
+          <p>A matching set: scarf, hat and a pair of warmers.</p>
+        </details>
+        <label for="colour-star-set">Colour</label>
+        <select id="colour-star-set">
+          <option>Green</option>
+          <option>Berry</option>
+          <option>Blue</option>
+        </select>
+        <button type="button" class="button" id="add-star-set">Add to cart</button>
+      </article>
+
+    </div>
+  </main>
+
+  <!-- Footer with an external link -->
+  <footer class="site-footer">
+    <p>© 2026 LIARA. Student project.</p>
+    <p><a href="https://en.wikipedia.org/wiki/Crochet" target="_blank" rel="noopener">Learn about crochet (Wikipedia)</a></p>
+  </footer>
+
+</body>
+</html>
